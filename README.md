@@ -1,0 +1,1 @@
+To build an AI-powered reasoning review layer that improves the quality of written arguments and decisions by identifying structural weaknesses, bias risks, and evidentiary gaps before they propagate.
